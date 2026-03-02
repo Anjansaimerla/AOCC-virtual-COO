@@ -1,0 +1,22 @@
+
+> aocc@1.0.0 dev
+> vite
+
+
+  VITE v7.3.1  ready in 204 ms
+
+  ➜  Local:   http://localhost:5173/
+  ➜  Network: use --host to expose
+  ➜  press h + enter to show help
+9:39:03 PM [vite] (client) hmr update /src/context/AgentContext.jsx, /src/pages/Escalations/Escalations.jsx
+9:39:03 PM [vite] (client) hmr invalidate /src/context/AgentContext.jsx Could not Fast Refresh ("default" export is incompatible). Learn more at https://github.com/vitejs/vite-plugin-react/tree/main/packages/plugin-react#consistent-components-exports
+9:39:03 PM [vite] (client) hmr update /src/App.jsx, /src/pages/Dashboard/Dashboard.jsx, /src/pages/AgentDetail/AgentDetail.jsx, /src/components/Layout/Sidebar.jsx, /src/pages/AllAgents/AllAgents.jsx, /src/pages/Escalations/Escalations.jsx, /src/pages/Communications/Communications.jsx, /src/components/Layout/Topbar.jsx, /src/pages/Analytics/Analytics.jsx
+9:39:48 PM [vite] (client) hmr update /src/context/AgentContext.jsx
+9:39:48 PM [vite] (client) hmr invalidate /src/context/AgentContext.jsx Could not Fast Refresh ("default" export is incompatible). Learn more at https://github.com/vitejs/vite-plugin-react/tree/main/packages/plugin-react#consistent-components-exports
+9:39:48 PM [vite] (client) hmr update /src/App.jsx, /src/pages/Dashboard/Dashboard.jsx, /src/pages/AgentDetail/AgentDetail.jsx, /src/components/Layout/Sidebar.jsx, /src/pages/AllAgents/AllAgents.jsx, /src/pages/Escalations/Escalations.jsx, /src/pages/Communications/Communications.jsx, /src/components/Layout/Topbar.jsx, /src/pages/Analytics/Analytics.jsx
+9:48:28 PM [vite] (client) hmr update /src/context/AgentContext.jsx, /src/pages/Escalations/Escalations.jsx
+9:48:28 PM [vite] (client) hmr invalidate /src/context/AgentContext.jsx Could not Fast Refresh ("default" export is incompatible). Learn more at https://github.com/vitejs/vite-plugin-react/tree/main/packages/plugin-react#consistent-components-exports
+9:48:28 PM [vite] (client) hmr update /src/App.jsx, /src/pages/Dashboard/Dashboard.jsx, /src/pages/AgentDetail/AgentDetail.jsx, /src/components/Layout/Sidebar.jsx, /src/pages/AllAgents/AllAgents.jsx, /src/pages/Escalations/Escalations.jsx, /src/pages/Communications/Communications.jsx, /src/components/Layout/Topbar.jsx, /src/pages/Analytics/Analytics.jsx
+9:48:30 PM [vite] (client) hmr update /src/context/AgentContext.jsx
+9:48:30 PM [vite] (client) hmr invalidate /src/context/AgentContext.jsx Could not Fast Refresh ("default" export is incompatible). Learn more at https://github.com/vitejs/vite-plugin-react/tree/main/packages/plugin-react#consistent-components-exports
+9:48:30 PM [vite] (client) hmr update /src/App.jsx, /src/pages/Dashboard/Dashboard.jsx, /src/pages/AgentDetail/AgentDetail.jsx, /src/components/Layout/Sidebar.jsx, /src/pages/AllAgents/AllAgents.jsx, /src/pages/Escalations/Escalations.jsx, /src/pages/Communications/Communications.jsx, /src/components/Layout/Topbar.jsx, /src/pages/Analytics/Analytics.jsx

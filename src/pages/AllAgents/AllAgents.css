@@ -1,0 +1,193 @@
+/* AllAgents.css */
+
+.all-agents {
+    animation: fade-in 0.4s ease both;
+}
+
+.agents-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: var(--space-lg);
+}
+
+@media (max-width: 1100px) {
+    .agents-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+.agent-overview-card {
+    cursor: pointer;
+    animation: slide-up 0.5s ease both;
+    position: relative;
+    overflow: hidden;
+}
+
+.agent-overview-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 2px;
+    background: var(--card-color);
+    opacity: 0.5;
+    transition: opacity var(--transition-fast);
+}
+
+.agent-overview-card:hover::before {
+    opacity: 1;
+    box-shadow: 0 0 15px var(--card-color);
+}
+
+.ao-header {
+    display: flex;
+    align-items: center;
+    gap: var(--space-md);
+    margin-bottom: var(--space-md);
+}
+
+.ao-avatar {
+    width: 48px;
+    height: 48px;
+    border-radius: var(--radius-md);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 1.5px solid;
+    flex-shrink: 0;
+}
+
+.ao-info {
+    flex: 1;
+}
+
+.ao-name {
+    font-size: 1rem;
+    font-weight: 700;
+}
+
+.ao-role {
+    font-size: 0.72rem;
+    color: var(--text-tertiary);
+}
+
+.agent-status-badge {
+    font-size: 0.65rem;
+    font-weight: 600;
+    padding: 3px 10px;
+    border-radius: var(--radius-full);
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+}
+
+.status-monitoring {
+    color: var(--low);
+    background: rgba(34, 197, 94, 0.1);
+    border: 1px solid rgba(34, 197, 94, 0.2);
+}
+
+.status-investigating {
+    color: var(--medium);
+    background: rgba(234, 179, 8, 0.1);
+    border: 1px solid rgba(234, 179, 8, 0.2);
+}
+
+.status-escalating {
+    color: var(--critical);
+    background: rgba(239, 68, 68, 0.1);
+    border: 1px solid rgba(239, 68, 68, 0.2);
+}
+
+.status-idle {
+    color: var(--text-muted);
+    background: rgba(71, 85, 105, 0.1);
+    border: 1px solid rgba(71, 85, 105, 0.2);
+}
+
+.ao-desc {
+    font-size: 0.78rem;
+    color: var(--text-tertiary);
+    line-height: 1.5;
+    margin-bottom: var(--space-md);
+}
+
+.ao-action-bar {
+    display: flex;
+    align-items: center;
+    gap: var(--space-sm);
+    padding: var(--space-sm) var(--space-md);
+    background: rgba(255, 255, 255, 0.02);
+    border-radius: var(--radius-sm);
+    margin-bottom: var(--space-md);
+}
+
+.ao-action-dot {
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    flex-shrink: 0;
+    animation: pulse-glow 2s ease infinite;
+}
+
+.ao-action-text {
+    font-size: 0.72rem;
+    color: var(--text-secondary);
+}
+
+.ao-chart {
+    margin: 0 calc(-1 * var(--space-xl));
+    opacity: 0.8;
+}
+
+.ao-findings {
+    margin-top: var(--space-md);
+}
+
+.ao-findings-label {
+    font-size: 0.65rem;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--text-muted);
+    font-weight: 600;
+    display: block;
+    margin-bottom: var(--space-sm);
+}
+
+.ao-finding-item {
+    display: flex;
+    align-items: flex-start;
+    gap: var(--space-sm);
+    padding: 4px 0;
+}
+
+.ao-finding-text {
+    font-size: 0.72rem;
+    color: var(--text-secondary);
+    line-height: 1.3;
+}
+
+.ao-no-findings {
+    font-size: 0.72rem;
+    color: var(--text-muted);
+}
+
+.ao-footer {
+    margin-top: var(--space-lg);
+    padding-top: var(--space-md);
+    border-top: 1px solid var(--border-primary);
+}
+
+.ao-view-detail {
+    font-size: 0.75rem;
+    color: var(--accent);
+    font-weight: 500;
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    transition: gap var(--transition-fast);
+}
+
+.agent-overview-card:hover .ao-view-detail {
+    gap: 8px;
+}

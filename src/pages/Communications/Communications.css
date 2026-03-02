@@ -1,0 +1,118 @@
+/* Communications.css */
+
+.comms-page {
+    animation: fade-in 0.4s ease both;
+}
+
+/* Stats */
+.comms-stats {
+    margin-bottom: var(--space-lg);
+}
+
+.comms-stat-card {
+    cursor: pointer;
+    padding: var(--space-lg);
+    transition: all var(--transition-fast);
+}
+
+.comms-stat-card.selected {
+    border-color: var(--stat-color);
+    box-shadow: 0 0 20px color-mix(in srgb, var(--stat-color, #3b82f6) 15%, transparent);
+}
+
+.comms-stat-name {
+    font-size: 0.82rem;
+    font-weight: 700;
+    display: block;
+    margin-bottom: var(--space-sm);
+}
+
+.comms-stat-nums {
+    display: flex;
+    gap: var(--space-lg);
+}
+
+.comms-stat-sent,
+.comms-stat-recv {
+    font-size: 0.72rem;
+    color: var(--text-tertiary);
+    font-weight: 500;
+}
+
+/* Filter */
+.comms-filter-bar {
+    display: flex;
+    align-items: center;
+    gap: var(--space-sm);
+    margin-bottom: var(--space-lg);
+    color: var(--text-muted);
+}
+
+/* Messages */
+.comms-messages {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-md);
+}
+
+.comm-msg {
+    padding: var(--space-lg) var(--space-xl);
+    animation: slide-up 0.3s ease both;
+}
+
+.comm-msg-route {
+    display: flex;
+    align-items: center;
+    gap: var(--space-md);
+    margin-bottom: var(--space-md);
+}
+
+.comm-msg-agent {
+    display: flex;
+    align-items: center;
+    gap: var(--space-sm);
+}
+
+.comm-msg-emoji {
+    font-size: 1.1rem;
+}
+
+.comm-msg-name {
+    font-size: 0.82rem;
+    font-weight: 600;
+}
+
+.comm-msg-arrow {
+    color: var(--text-muted);
+    display: flex;
+    align-items: center;
+}
+
+.comm-msg-time {
+    font-size: 0.65rem;
+    color: var(--text-muted);
+    margin-left: auto;
+    font-variant-numeric: tabular-nums;
+}
+
+.comm-msg-body {
+    display: flex;
+    align-items: flex-start;
+    gap: var(--space-md);
+    padding: var(--space-md) var(--space-lg);
+    background: rgba(255, 255, 255, 0.02);
+    border-radius: var(--radius-md);
+    border-left: 3px solid var(--accent);
+}
+
+.comm-msg-icon {
+    color: var(--text-muted);
+    flex-shrink: 0;
+    margin-top: 2px;
+}
+
+.comm-msg-body p {
+    font-size: 0.82rem;
+    color: var(--text-secondary);
+    line-height: 1.5;
+}

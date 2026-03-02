@@ -1,0 +1,229 @@
+/* Escalations.css */
+
+.escalations-page {
+    animation: fade-in 0.4s ease both;
+}
+
+.esc-stats {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: var(--space-lg);
+    margin-bottom: var(--space-xl);
+}
+
+.esc-stat-card {
+    display: flex;
+    align-items: center;
+    gap: var(--space-lg);
+    padding: var(--space-xl);
+}
+
+.esc-stat-value {
+    font-size: 1.8rem;
+    font-weight: 800;
+    letter-spacing: -0.02em;
+}
+
+.esc-stat-label {
+    font-size: 0.72rem;
+    color: var(--text-tertiary);
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    font-weight: 500;
+}
+
+/* Filters */
+.esc-filters {
+    display: flex;
+    align-items: center;
+    gap: var(--space-sm);
+    margin-bottom: var(--space-lg);
+    color: var(--text-muted);
+}
+
+.filter-btn {
+    font-size: 0.75rem;
+    font-weight: 500;
+    padding: 5px 14px;
+    border-radius: var(--radius-full);
+    text-transform: capitalize;
+    color: var(--text-secondary);
+    border: 1px solid var(--border-primary);
+    transition: all var(--transition-fast);
+}
+
+.filter-btn:hover {
+    color: var(--text-primary);
+    border-color: var(--border-secondary);
+}
+
+.filter-btn.active {
+    color: var(--accent);
+    background: var(--accent-bg);
+    border-color: var(--accent-border);
+}
+
+/* Escalation Cards */
+.esc-list {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-md);
+}
+
+.esc-card {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    animation: slide-up 0.4s ease both;
+    cursor: default;
+    padding: var(--space-lg) var(--space-xl);
+}
+
+.esc-card.resolved {
+    opacity: 0.6;
+}
+
+.esc-card.dismissed {
+    opacity: 0.4;
+}
+
+.esc-card-left {
+    display: flex;
+    gap: var(--space-lg);
+    flex: 1;
+}
+
+.esc-severity-bar {
+    width: 4px;
+    border-radius: var(--radius-full);
+    flex-shrink: 0;
+    align-self: stretch;
+}
+
+.sev-bg-critical {
+    background: var(--critical);
+}
+
+.sev-bg-high {
+    background: var(--high);
+}
+
+.sev-bg-medium {
+    background: var(--medium);
+}
+
+.sev-bg-low {
+    background: var(--low);
+}
+
+.esc-card-header {
+    display: flex;
+    align-items: center;
+    gap: var(--space-sm);
+    margin-bottom: var(--space-sm);
+    flex-wrap: wrap;
+}
+
+.esc-source {
+    font-size: 0.72rem;
+    font-weight: 600;
+}
+
+.esc-status-tag {
+    font-size: 0.6rem;
+    font-weight: 700;
+    padding: 2px 8px;
+    border-radius: var(--radius-full);
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+}
+
+.esc-status-tag.pending {
+    color: var(--medium);
+    background: rgba(234, 179, 8, 0.1);
+}
+
+.esc-status-tag.resolved {
+    color: var(--low);
+    background: rgba(34, 197, 94, 0.1);
+}
+
+.esc-status-tag.dismissed {
+    color: var(--text-muted);
+    background: rgba(71, 85, 105, 0.1);
+}
+
+.esc-time {
+    font-size: 0.65rem;
+    color: var(--text-muted);
+    margin-left: auto;
+}
+
+.esc-title {
+    font-size: 0.88rem;
+    font-weight: 600;
+    margin-bottom: var(--space-xs);
+    color: var(--text-primary);
+}
+
+.esc-context {
+    font-size: 0.75rem;
+    color: var(--text-tertiary);
+    line-height: 1.4;
+}
+
+/* Actions */
+.esc-actions {
+    display: flex;
+    gap: var(--space-sm);
+    flex-shrink: 0;
+    margin-left: var(--space-xl);
+}
+
+.esc-action-btn {
+    display: flex;
+    align-items: center;
+    gap: var(--space-xs);
+    padding: 7px 14px;
+    font-size: 0.75rem;
+    font-weight: 500;
+    border-radius: var(--radius-md);
+    transition: all var(--transition-fast);
+}
+
+.esc-action-btn.resolve {
+    color: var(--low);
+    background: rgba(34, 197, 94, 0.08);
+    border: 1px solid rgba(34, 197, 94, 0.2);
+}
+
+.esc-action-btn.resolve:hover {
+    background: rgba(34, 197, 94, 0.15);
+}
+
+.esc-action-btn.dismiss {
+    color: var(--text-secondary);
+    background: rgba(255, 255, 255, 0.03);
+    border: 1px solid var(--border-primary);
+}
+
+.esc-action-btn.dismiss:hover {
+    color: var(--text-primary);
+    background: rgba(255, 255, 255, 0.06);
+}
+
+@media (max-width: 768px) {
+    .esc-stats {
+        grid-template-columns: 1fr;
+    }
+
+    .esc-card {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: var(--space-md);
+    }
+
+    .esc-actions {
+        margin-left: 0;
+    }
+}

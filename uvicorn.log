@@ -1,0 +1,559 @@
+INFO:     Will watch for changes in these directories: ['/Users/anjansaimerla/AOCC']
+INFO:     Uvicorn running on http://127.0.0.1:8000 (Press CTRL+C to quit)
+INFO:     Started reloader process [70454] using StatReload
+INFO:     Started server process [70486]
+INFO:     Waiting for application startup.
+20:57:15 │ ⚙️  ENGINE           │ INFO     │ ============================================================
+20:57:15 │ ⚙️  ENGINE           │ INFO     │   AOCC — AI Operations Command Center v1.0.0
+20:57:15 │ ⚙️  ENGINE           │ INFO     │ ============================================================
+20:57:15 │ ⚙️  ENGINE           │ INFO     │ Initializing Agents...
+20:57:15 │ 📡 A2A_PROTOCOL       │ INFO     │ Agent 'ops' registered with A2A protocol
+20:57:15 │ 📡 A2A_PROTOCOL       │ INFO     │ Agent 'sales' registered with A2A protocol
+20:57:15 │ 📡 A2A_PROTOCOL       │ INFO     │ Agent 'support' registered with A2A protocol
+20:57:15 │ 📡 A2A_PROTOCOL       │ INFO     │ Agent 'finance' registered with A2A protocol
+20:57:15 │ 🟢 OPS_AGENT          │ INFO     │ Initializing Ops Agent...
+20:57:15 │ 🟢 OPS_AGENT          │ INFO     │ Initializing task store with mock data...
+20:57:15 │ 🟢 OPS_AGENT          │ INFO     │ Loaded 15 tasks, 9 team members, 2 sprints
+20:57:15 │ 🟢 OPS_AGENT          │ INFO     │ ✅ Gemini AI connected successfully
+20:57:15 │ 🟢 OPS_AGENT          │ INFO     │ ✅ Ops Agent initialized and ready
+20:57:15 │ 💰 SALES_AGENT        │ INFO     │ Initializing Sales Agent...
+20:57:15 │ 💰 SALES_AGENT        │ INFO     │ Data loaded — 15 leads, 9 active deals, ₹5,350,000 pipeline value
+20:57:15 │ 💰 SALES_AGENT        │ INFO     │ Gemini AI enabled (gemini-2.0-flash)
+20:57:15 │ 💰 SALES_AGENT        │ INFO     │ ✅ Sales Agent ready
+20:57:15 │ 🎧 SUPPORT_AGENT      │ INFO     │ Initializing Support Agent...
+20:57:15 │ 🎧 SUPPORT_AGENT      │ INFO     │ ✅ Gemini AI connected successfully
+20:57:15 │ 🎧 SUPPORT_AGENT      │ INFO     │ ✅ Support Agent initialized and ready
+ERROR:    Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/site-packages/starlette/routing.py", line 693, in lifespan
+    async with self.lifespan_context(app) as maybe_state:
+               ~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/contextlib.py", line 214, in __aenter__
+    return await anext(self.gen)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/site-packages/fastapi/routing.py", line 133, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+               ~~~~~~~~~~~~~~~~^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/contextlib.py", line 214, in __aenter__
+    return await anext(self.gen)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/site-packages/fastapi/routing.py", line 133, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+               ~~~~~~~~~~~~~~~~^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/contextlib.py", line 214, in __aenter__
+    return await anext(self.gen)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/site-packages/fastapi/routing.py", line 133, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+               ~~~~~~~~~~~~~~~~^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/contextlib.py", line 214, in __aenter__
+    return await anext(self.gen)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/site-packages/fastapi/routing.py", line 133, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+               ~~~~~~~~~~~~~~~~^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/contextlib.py", line 214, in __aenter__
+    return await anext(self.gen)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/anjansaimerla/AOCC/backend/main.py", line 48, in lifespan
+    await finance_agent.initialize()
+          ^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'FinanceAgent' object has no attribute 'initialize'
+
+ERROR:    Application startup failed. Exiting.
+WARNING:  StatReload detected changes in 'backend/agents/finance_agent.py'. Reloading...
+INFO:     Started server process [70883]
+INFO:     Waiting for application startup.
+21:00:44 │ ⚙️  ENGINE           │ INFO     │ ============================================================
+21:00:44 │ ⚙️  ENGINE           │ INFO     │   AOCC — AI Operations Command Center v1.0.0
+21:00:44 │ ⚙️  ENGINE           │ INFO     │ ============================================================
+21:00:44 │ ⚙️  ENGINE           │ INFO     │ Initializing Agents...
+21:00:44 │ 📡 A2A_PROTOCOL       │ INFO     │ Agent 'ops' registered with A2A protocol
+21:00:44 │ 📡 A2A_PROTOCOL       │ INFO     │ Agent 'sales' registered with A2A protocol
+21:00:44 │ 📡 A2A_PROTOCOL       │ INFO     │ Agent 'support' registered with A2A protocol
+21:00:44 │ 📡 A2A_PROTOCOL       │ INFO     │ Agent 'finance' registered with A2A protocol
+21:00:44 │ 🟢 OPS_AGENT          │ INFO     │ Initializing Ops Agent...
+21:00:44 │ 🟢 OPS_AGENT          │ INFO     │ Initializing task store with mock data...
+21:00:44 │ 🟢 OPS_AGENT          │ INFO     │ Loaded 15 tasks, 9 team members, 2 sprints
+21:00:44 │ 🟢 OPS_AGENT          │ INFO     │ ✅ Gemini AI connected successfully
+21:00:44 │ 🟢 OPS_AGENT          │ INFO     │ ✅ Ops Agent initialized and ready
+21:00:44 │ 💰 SALES_AGENT        │ INFO     │ Initializing Sales Agent...
+21:00:44 │ 💰 SALES_AGENT        │ INFO     │ Data loaded — 15 leads, 9 active deals, ₹5,350,000 pipeline value
+21:00:44 │ 💰 SALES_AGENT        │ INFO     │ Gemini AI enabled (gemini-2.0-flash)
+21:00:44 │ 💰 SALES_AGENT        │ INFO     │ ✅ Sales Agent ready
+21:00:44 │ 🎧 SUPPORT_AGENT      │ INFO     │ Initializing Support Agent...
+21:00:44 │ 🎧 SUPPORT_AGENT      │ INFO     │ ✅ Gemini AI connected successfully
+21:00:44 │ 🎧 SUPPORT_AGENT      │ INFO     │ ✅ Support Agent initialized and ready
+21:00:44 │ ⚙️  ENGINE           │ INFO     │ Initializing Finance Agent...
+21:00:44 │ ⚙️  ENGINE           │ INFO     │ ✅ Finance Agent initialized and ready
+21:00:44 │ ⚙️  ENGINE           │ INFO     │ 🟢 Ops Agent monitoring started
+21:00:44 │ ⚙️  ENGINE           │ INFO     │ 💰 Sales Agent monitoring started
+21:00:44 │ ⚙️  ENGINE           │ INFO     │ 🎧 Support Agent monitoring started
+21:00:44 │ ⚙️  ENGINE           │ INFO     │ 🏦 Finance Agent monitoring started
+21:00:44 │ ⚙️  ENGINE           │ INFO     │ Running initial scans...
+21:00:44 │ 🟢 OPS_AGENT          │ INFO     │ ═══ SCAN #1 STARTED ═══
+21:00:44 │ 🟢 OPS_AGENT          │ WARNING  │ 🚨 OVERDUE IN-PROGRESS: "Implement SSO Authentication for Enterprise Clients" | Assignee: Rohan Gupta | Elapsed: 12d / Allotted: 5d | Overdue by: 7d
+21:00:44 │ 🟢 OPS_AGENT          │ WARNING  │ 🚨 OVERDUE IN-PROGRESS: "Fix Payment Gateway Timeout Issue (Stripe)" | Assignee: Sneha Rao | Elapsed: 6d / Allotted: 3d | Overdue by: 3d
+21:00:44 │ 🟢 OPS_AGENT          │ INFO     │ Found 2 overdue in-progress tasks
+21:00:44 │ 🟢 OPS_AGENT          │ INFO     │ 🧠 Querying Gemini for AI analysis...
+21:00:44 │ 🟢 OPS_AGENT          │ ERROR    │ Gemini AI analysis failed: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_input_token_count, limit: 0, model: gemini-2.0-flash\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash\nPlease retry in 15.397937141s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://ai.google.dev/gemini-api/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_input_token_count', 'quotaId': 'GenerateContentInputTokensPerModelPerMinute-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-2.0-flash'}}, {'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerMinutePerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-2.0-flash'}}, {'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-2.0-flash'}}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '15s'}]}}
+21:00:44 │ 🟢 OPS_AGENT          │ WARNING  │ ⬆️ ESCALATED: ⚠️ OVERDUE: Implement SSO Authentication for Enterprise Clients
+21:00:44 │ 🟢 OPS_AGENT          │ WARNING  │ ⬆️ ESCALATED: ⚠️ OVERDUE: Fix Payment Gateway Timeout Issue (Stripe)
+21:00:44 │ 🟢 OPS_AGENT          │ WARNING  │ ⬆️ ESCALATED: Overallocated: Rohan Gupta at 135%
+21:00:44 │ 🟢 OPS_AGENT          │ WARNING  │ ⬆️ ESCALATED: Overallocated: Kavya Reddy at 114%
+21:00:44 │ 📡 A2A_PROTOCOL       │ INFO     │ MSG [HIGH] ops → support | type=alert | "High task backlog detected — 4 bottleneck(s) may impact ticket resolution SLAs"
+21:00:44 │ 📡 A2A_PROTOCOL       │ ERROR    │ DELIVERY FAILED to 'support': 'SupportAgent' object is not callable
+21:00:44 │ 📡 A2A_PROTOCOL       │ INFO     │ MSG [HIGH] ops → sales | type=alert | "2 task(s) overdue while in-progress — this may affect client delivery timelines"
+21:00:44 │ 📡 A2A_PROTOCOL       │ ERROR    │ DELIVERY FAILED to 'sales': 'SalesAgent' object is not callable
+21:00:44 │ 📡 A2A_PROTOCOL       │ INFO     │ MSG [MEDIUM] ops → finance | type=alert | "Resource overallocation detected for 2 member(s) — may require additional contra..."
+21:00:44 │ 📡 A2A_PROTOCOL       │ ERROR    │ DELIVERY FAILED to 'finance': 'FinanceAgent' object is not callable
+21:00:44 │ 📡 A2A_PROTOCOL       │ INFO     │ MSG [HIGH] ops → sales | type=alert | "Current sprint at risk — product delivery may be delayed"
+21:00:44 │ 📡 A2A_PROTOCOL       │ ERROR    │ DELIVERY FAILED to 'sales': 'SalesAgent' object is not callable
+21:00:44 │ 📡 A2A_PROTOCOL       │ INFO     │ MSG [LOW] ops → finance | type=info | "Sprint velocity below target — resource costs may increase if deadline extension..."
+21:00:44 │ 📡 A2A_PROTOCOL       │ ERROR    │ DELIVERY FAILED to 'finance': 'FinanceAgent' object is not callable
+21:00:44 │ 🟢 OPS_AGENT          │ INFO     │ ═══ SCAN #1 COMPLETE ═══ findings=11 alerts=4 escalations=4
+21:00:44 │ 💰 SALES_AGENT        │ INFO     │ ━━━ Scan #1 started ━━━
+21:00:44 │ 💰 SALES_AGENT        │ INFO     │ Lead Intelligence: 3 hot, 5 neglected
+21:00:44 │ 💰 SALES_AGENT        │ INFO     │ Follow-up Engine: 6 overdue (3 critical)
+21:00:44 │ 📡 A2A_PROTOCOL       │ INFO     │ MSG [HIGH] sales → ops | type=alert | "⚠️ High-value deal at risk: TechVista — Enterprise License (Annual) (₹720,000). ..."
+21:00:44 │ 📡 A2A_PROTOCOL       │ ERROR    │ DELIVERY FAILED to 'ops': 'OpsAgent' object is not callable
+21:00:44 │ 📡 A2A_PROTOCOL       │ INFO     │ MSG [CRITICAL] sales → ops | type=alert | "🚧 Technical blocker on deal: CloudNine — Infrastructure Monitoring (₹550,000). I..."
+21:00:44 │ 📡 A2A_PROTOCOL       │ ERROR    │ DELIVERY FAILED to 'ops': 'OpsAgent' object is not callable
+21:00:44 │ 📡 A2A_PROTOCOL       │ INFO     │ MSG [CRITICAL] sales → ops | type=alert | "🚧 Technical blocker on deal: Nexus Retail — POS Analytics (200 stores) (₹680,000..."
+21:00:44 │ 📡 A2A_PROTOCOL       │ ERROR    │ DELIVERY FAILED to 'ops': 'OpsAgent' object is not callable
+21:00:44 │ 💰 SALES_AGENT        │ INFO     │ Pipeline Risk: 2 stagnant, 3 at-risk, 0 high-value inactive
+21:00:44 │ 💰 SALES_AGENT        │ WARNING  │ AI analysis failed: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_input_token_count, limit: 0, model: gemini-2.0-flash\nPlease retry in 15.153182533s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://ai.google.dev/gemini-api/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-2.0-flash'}}, {'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerMinutePerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-2.0-flash'}}, {'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_input_token_count', 'quotaId': 'GenerateContentInputTokensPerModelPerMinute-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-2.0-flash'}}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '15s'}]}}. Skipping.
+21:00:44 │ 💰 SALES_AGENT        │ INFO     │ 📢 Escalation: Missed call: UrbanLogix Delivery
+21:00:44 │ 💰 SALES_AGENT        │ INFO     │ 📢 Escalation: Missed email: UrbanLogix — Fleet Tracking Suite
+21:00:44 │ 💰 SALES_AGENT        │ INFO     │ 📢 Escalation: Missed call: TechVista — Enterprise License
+21:00:44 │ 💰 SALES_AGENT        │ INFO     │ 📢 Escalation: Missed whatsapp: EduSpark Learning
+21:00:44 │ 💰 SALES_AGENT        │ INFO     │ 📢 Escalation: Missed call: SteelForge Industries
+21:00:44 │ 💰 SALES_AGENT        │ INFO     │ 📢 Escalation: Deal stuck: UrbanLogix — Fleet Tracking Suite
+21:00:44 │ 💰 SALES_AGENT        │ INFO     │ 📢 Escalation: Deal stuck: QuickBite — POS Analytics Platform
+21:00:44 │ 💰 SALES_AGENT        │ INFO     │ 📢 Escalation: Deal at risk: TechVista — Enterprise License (Annual)
+21:00:44 │ 💰 SALES_AGENT        │ INFO     │ 📢 Escalation: Deal at risk: CloudNine — Infrastructure Monitoring
+21:00:44 │ 💰 SALES_AGENT        │ INFO     │ 📢 Escalation: Deal at risk: Nexus Retail — POS Analytics (200 stores)
+21:00:44 │ 📡 A2A_PROTOCOL       │ INFO     │ MSG [CRITICAL] sales → ops | type=alert | "🚧 Technical blocker on deal: CloudNine — Infrastructure Monitoring (₹550,000). I..."
+21:00:44 │ 📡 A2A_PROTOCOL       │ ERROR    │ DELIVERY FAILED to 'ops': 'OpsAgent' object is not callable
+21:00:44 │ 📡 A2A_PROTOCOL       │ INFO     │ MSG [CRITICAL] sales → ops | type=alert | "🚧 Technical blocker on deal: Nexus Retail — POS Analytics (200 stores) (₹680,000..."
+21:00:44 │ 📡 A2A_PROTOCOL       │ ERROR    │ DELIVERY FAILED to 'ops': 'OpsAgent' object is not callable
+21:00:44 │ 📡 A2A_PROTOCOL       │ INFO     │ MSG [HIGH] sales → ops | type=alert | "⚠️ High-value deal at risk: TechVista — Enterprise License (Annual) (₹720,000). ..."
+21:00:44 │ 📡 A2A_PROTOCOL       │ ERROR    │ DELIVERY FAILED to 'ops': 'OpsAgent' object is not callable
+21:00:44 │ 📡 A2A_PROTOCOL       │ INFO     │ MSG [HIGH] sales → ops | type=alert | "⚠️ High-value deal at risk: CloudNine — Infrastructure Monitoring (₹550,000). Re..."
+21:00:44 │ 📡 A2A_PROTOCOL       │ ERROR    │ DELIVERY FAILED to 'ops': 'OpsAgent' object is not callable
+21:00:44 │ 📡 A2A_PROTOCOL       │ INFO     │ MSG [HIGH] sales → ops | type=alert | "⚠️ High-value deal at risk: Nexus Retail — POS Analytics (200 stores) (₹680,000)..."
+21:00:44 │ 📡 A2A_PROTOCOL       │ ERROR    │ DELIVERY FAILED to 'ops': 'OpsAgent' object is not callable
+21:00:44 │ 📡 A2A_PROTOCOL       │ INFO     │ MSG [HIGH] sales → ops | type=request | "💎 High-value deal CloudNine — Infrastructure Monitoring (₹550,000) needs feature..."
+21:00:44 │ 📡 A2A_PROTOCOL       │ ERROR    │ DELIVERY FAILED to 'ops': 'OpsAgent' object is not callable
+21:00:44 │ 📡 A2A_PROTOCOL       │ INFO     │ MSG [HIGH] sales → ops | type=request | "💎 High-value deal Nexus Retail — POS Analytics (200 stores) (₹680,000) needs fea..."
+21:00:44 │ 📡 A2A_PROTOCOL       │ ERROR    │ DELIVERY FAILED to 'ops': 'OpsAgent' object is not callable
+21:00:44 │ 📡 A2A_PROTOCOL       │ INFO     │ MSG [LOW] sales → ops | type=info | "🎉 Deal closed: MediSync — Patient Dashboard v1 (₹280,000) by Priya Kapoor. Pleas..."
+21:00:44 │ 📡 A2A_PROTOCOL       │ ERROR    │ DELIVERY FAILED to 'ops': 'OpsAgent' object is not callable
+21:00:44 │ 📡 A2A_PROTOCOL       │ INFO     │ MSG [LOW] sales → ops | type=info | "🎉 Deal closed: BrightStar — IoT Dashboard Pilot (₹180,000) by Kavita Singh. Plea..."
+21:00:44 │ 📡 A2A_PROTOCOL       │ ERROR    │ DELIVERY FAILED to 'ops': 'OpsAgent' object is not callable
+21:00:44 │ 💰 SALES_AGENT        │ INFO     │ ━━━ Scan #1 complete (0.2s) — 13 findings, 12 alerts, 19 recommendations ━━━
+21:00:44 │ 🎧 SUPPORT_AGENT      │ INFO     │ ═══ SUPPORT SCAN #1 STARTED ═══
+21:00:44 │ 🎧 SUPPORT_AGENT      │ INFO     │ 🧠 Querying Gemini for support trend analysis...
+21:00:45 │ 🎧 SUPPORT_AGENT      │ ERROR    │ Gemini AI analysis failed: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_input_token_count, limit: 0, model: gemini-2.0-flash\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash\nPlease retry in 14.918230928s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://ai.google.dev/gemini-api/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_input_token_count', 'quotaId': 'GenerateContentInputTokensPerModelPerMinute-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-2.0-flash'}}, {'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerMinutePerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-2.0-flash'}}, {'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-2.0-flash'}}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '14s'}]}}
+21:00:45 │ 🎧 SUPPORT_AGENT      │ WARNING  │ ⬆️ ESCALATED: 🚨 SLA BREACH: tick-001
+21:00:45 │ 🎧 SUPPORT_AGENT      │ WARNING  │ ⬆️ ESCALATED: ⚠️ CRITICAL TICKET: tick-004
+21:00:45 │ 🎧 SUPPORT_AGENT      │ INFO     │ ═══ SUPPORT SCAN #1 COMPLETE ═══ findings=6 alerts=2 escalations=2
+21:00:45 │ ⚙️  ENGINE           │ INFO     │ 💰 ═══ FINANCE SCAN STARTED ═══
+21:00:45 │ ⚙️  ENGINE           │ WARNING  │ 🚨 TIER 1 ALERT: AWS spend increased 40% compared to last week average — potential infrastructure anomaly.
+21:00:45 │ 📡 A2A_PROTOCOL       │ INFO     │ MSG [HIGH] finance → ops | type=alert | "Cloud anomaly detected: AWS billing spiked 40%. Check infrastructure for misconf..."
+21:00:45 │ 📡 A2A_PROTOCOL       │ ERROR    │ DELIVERY FAILED to 'ops': 'OpsAgent' object is not callable
+21:00:46 │ ⚙️  ENGINE           │ INFO     │ 🔎 LEAK: 30 Notion subscriptions unused for >30 days — ₹288,000/year potential savings.
+21:00:46 │ ⚙️  ENGINE           │ WARNING  │ 🚨 CRITICAL: Client Nexus Retail payment of ₹120,000 is deeply overdue/bounced. Flagging as High Credit Risk.
+21:00:46 │ 📡 A2A_PROTOCOL       │ INFO     │ MSG [CRITICAL] finance → sales | type=alert | "Client Nexus Retail unpaid for 30 days. Pause ALL upselling efforts until paymen..."
+21:00:46 │ 📡 A2A_PROTOCOL       │ ERROR    │ DELIVERY FAILED to 'sales': 'SalesAgent' object is not callable
+21:00:46 │ 📡 A2A_PROTOCOL       │ INFO     │ MSG [MEDIUM] finance → sales | type=alert | "Client TechVista payment pending (15 days). Proceed with caution on new deals. F..."
+21:00:46 │ 📡 A2A_PROTOCOL       │ ERROR    │ DELIVERY FAILED to 'sales': 'SalesAgent' object is not callable
+21:00:47 │ 📡 A2A_PROTOCOL       │ INFO     │ MSG [HIGH] finance → ops | type=alert | "Project 'Implement SSO Authentication for Enterprise Clients' efficiency severel..."
+21:00:47 │ 📡 A2A_PROTOCOL       │ ERROR    │ DELIVERY FAILED to 'ops': 'OpsAgent' object is not callable
+21:00:47 │ 📡 A2A_PROTOCOL       │ INFO     │ MSG [HIGH] finance → ops | type=alert | "Project 'Fix Payment Gateway Timeout Issue (Stripe)' efficiency severely degrade..."
+21:00:47 │ 📡 A2A_PROTOCOL       │ ERROR    │ DELIVERY FAILED to 'ops': 'OpsAgent' object is not callable
+21:00:51 │ ⚙️  ENGINE           │ INFO     │ 💰 ═══ FINANCE SCAN COMPLETE ═══
+INFO:     Application startup complete.
+INFO:     ('127.0.0.1', 50524) - "WebSocket /ws/sales" [accepted]
+21:00:51 │ 🌐 API                │ INFO     │ WebSocket connected. Total: 1
+INFO:     connection open
+INFO:     ('127.0.0.1', 50529) - "WebSocket /ws/finance" [accepted]
+21:00:51 │ 🌐 API                │ INFO     │ WebSocket connected. Total: 2
+INFO:     connection open
+INFO:     ('127.0.0.1', 50530) - "WebSocket /ws/support" [accepted]
+21:00:51 │ 🌐 API                │ INFO     │ WebSocket connected. Total: 3
+INFO:     connection open
+INFO:     ('127.0.0.1', 50531) - "WebSocket /ws/finance" [accepted]
+21:00:51 │ 🌐 API                │ INFO     │ WebSocket connected. Total: 4
+INFO:     connection open
+INFO:     ('127.0.0.1', 50532) - "WebSocket /ws/ops" [accepted]
+21:00:51 │ 🌐 API                │ INFO     │ WebSocket connected. Total: 5
+INFO:     connection open
+INFO:     ('127.0.0.1', 50533) - "WebSocket /ws/sales" [accepted]
+21:00:51 │ 🌐 API                │ INFO     │ WebSocket connected. Total: 6
+INFO:     connection open
+INFO:     ('127.0.0.1', 50534) - "WebSocket /ws/ops" [accepted]
+21:00:51 │ 🌐 API                │ INFO     │ WebSocket connected. Total: 7
+INFO:     connection open
+INFO:     ('127.0.0.1', 50535) - "WebSocket /ws/support" [accepted]
+21:00:51 │ 🌐 API                │ INFO     │ WebSocket connected. Total: 8
+INFO:     connection open
+INFO:     127.0.0.1:50541 - "GET /api/ops/findings HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50546 - "GET /api/support/findings HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50562 - "GET /api/ops/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50564 - "GET /api/ops/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50565 - "GET /api/a2a/log HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50567 - "GET /api/ops/findings?limit=50 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50569 - "GET /api/sales/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50570 - "GET /api/sales/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50562 - "GET /api/sales/findings?limit=50 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50564 - "GET /api/support/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50565 - "GET /api/support/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50567 - "GET /api/support/findings?limit=50 HTTP/1.1" 200 OK
+INFO:     ('127.0.0.1', 50572) - "WebSocket /ws/ops" [accepted]
+21:01:45 │ 🌐 API                │ INFO     │ WebSocket connected. Total: 9
+INFO:     connection closed
+21:01:45 │ 🌐 API                │ INFO     │ WebSocket disconnected. Total: 8
+INFO:     127.0.0.1:50564 - "GET /api/ops/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50565 - "GET /api/ops/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50567 - "GET /api/a2a/log HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50569 - "GET /api/finance/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50564 - "GET /api/ops/findings?limit=50 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50565 - "GET /api/sales/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50567 - "GET /api/sales/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50570 - "GET /api/finance/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50562 - "GET /api/finance/findings?limit=50 HTTP/1.1" 200 OK
+INFO:     ('127.0.0.1', 50575) - "WebSocket /ws/ops" [accepted]
+21:01:45 │ 🌐 API                │ INFO     │ WebSocket connected. Total: 9
+INFO:     127.0.0.1:50569 - "GET /api/sales/findings?limit=50 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50564 - "GET /api/support/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50565 - "GET /api/support/metrics HTTP/1.1" 200 OK
+INFO:     connection open
+INFO:     127.0.0.1:50567 - "GET /api/support/findings?limit=50 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50570 - "GET /api/finance/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50562 - "GET /api/finance/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50569 - "GET /api/finance/findings?limit=50 HTTP/1.1" 200 OK
+INFO:     ('127.0.0.1', 50579) - "WebSocket /ws/sales" [accepted]
+21:01:45 │ 🌐 API                │ INFO     │ WebSocket connected. Total: 10
+INFO:     connection open
+INFO:     ('127.0.0.1', 50580) - "WebSocket /ws/support" [accepted]
+21:01:45 │ 🌐 API                │ INFO     │ WebSocket connected. Total: 11
+INFO:     connection open
+INFO:     ('127.0.0.1', 50581) - "WebSocket /ws/finance" [accepted]
+21:01:45 │ 🌐 API                │ INFO     │ WebSocket connected. Total: 12
+INFO:     connection open
+INFO:     127.0.0.1:50569 - "GET /api/ops/escalations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50562 - "GET /api/ops/escalations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50562 - "GET /api/sales/escalations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50562 - "GET /api/sales/escalations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50562 - "GET /api/finance/escalations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50562 - "GET /api/finance/escalations HTTP/1.1" 200 OK
+21:03:43 │ 🌐 API                │ INFO     │ WebSocket disconnected. Total: 11
+INFO:     connection closed
+INFO:     connection closed
+INFO:     connection closed
+INFO:     connection closed
+INFO:     127.0.0.1:50619 - "GET /api/ops/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50622 - "GET /api/ops/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50623 - "GET /api/a2a/log HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50633 - "GET /api/ops/findings?limit=50 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50635 - "GET /api/sales/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50636 - "GET /api/sales/metrics HTTP/1.1" 200 OK
+INFO:     ('127.0.0.1', 50625) - "WebSocket /ws/ops" [accepted]
+21:03:45 │ 🌐 API                │ INFO     │ WebSocket connected. Total: 12
+INFO:     ('127.0.0.1', 50629) - "WebSocket /ws/ops" [accepted]
+21:03:45 │ 🌐 API                │ INFO     │ WebSocket connected. Total: 13
+INFO:     connection closed
+INFO:     connection open
+21:03:45 │ 🌐 API                │ INFO     │ WebSocket disconnected. Total: 12
+INFO:     127.0.0.1:50619 - "GET /api/sales/findings?limit=50 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50622 - "GET /api/support/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50623 - "GET /api/support/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50633 - "GET /api/support/findings?limit=50 HTTP/1.1" 200 OK
+21:03:45 │ 🌐 API                │ INFO     │ WebSocket disconnected. Total: 11
+21:03:45 │ 🌐 API                │ INFO     │ WebSocket disconnected. Total: 10
+21:03:45 │ 🌐 API                │ INFO     │ WebSocket disconnected. Total: 9
+INFO:     127.0.0.1:50622 - "GET /api/ops/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50623 - "GET /api/ops/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50633 - "GET /api/a2a/log HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50635 - "GET /api/finance/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50622 - "GET /api/ops/findings?limit=50 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50623 - "GET /api/sales/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50633 - "GET /api/sales/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50619 - "GET /api/finance/findings?limit=50 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50636 - "GET /api/finance/metrics HTTP/1.1" 200 OK
+INFO:     ('127.0.0.1', 50639) - "WebSocket /ws/sales" [accepted]
+21:03:46 │ 🌐 API                │ INFO     │ WebSocket connected. Total: 10
+INFO:     127.0.0.1:50635 - "GET /api/sales/findings?limit=50 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50622 - "GET /api/support/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50623 - "GET /api/support/metrics HTTP/1.1" 200 OK
+INFO:     connection open
+INFO:     127.0.0.1:50633 - "GET /api/support/findings?limit=50 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50622 - "GET /api/ops/escalations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50619 - "GET /api/finance/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50636 - "GET /api/finance/findings?limit=50 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50622 - "GET /api/sales/escalations HTTP/1.1" 200 OK
+INFO:     ('127.0.0.1', 50640) - "WebSocket /ws/support" [accepted]
+21:03:46 │ 🌐 API                │ INFO     │ WebSocket connected. Total: 11
+INFO:     127.0.0.1:50635 - "GET /api/finance/metrics HTTP/1.1" 200 OK
+INFO:     connection open
+INFO:     ('127.0.0.1', 50641) - "WebSocket /ws/finance" [accepted]
+21:03:46 │ 🌐 API                │ INFO     │ WebSocket connected. Total: 12
+INFO:     connection open
+INFO:     127.0.0.1:50622 - "GET /api/ops/escalations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50635 - "GET /api/finance/escalations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50635 - "GET /api/sales/escalations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50635 - "GET /api/finance/escalations HTTP/1.1" 200 OK
+INFO:     connection closed
+INFO:     connection closed
+INFO:     connection closed
+INFO:     connection closed
+21:04:12 │ 🌐 API                │ INFO     │ WebSocket disconnected. Total: 11
+21:04:13 │ 🌐 API                │ INFO     │ WebSocket disconnected. Total: 10
+21:04:13 │ 🌐 API                │ INFO     │ WebSocket disconnected. Total: 9
+21:04:13 │ 🌐 API                │ INFO     │ WebSocket disconnected. Total: 8
+INFO:     127.0.0.1:50653 - "GET /api/ops/findings HTTP/1.1" 200 OK
+INFO:     connection closed
+INFO:     connection closed
+INFO:     connection closed
+INFO:     connection closed
+21:07:15 │ 🌐 API                │ INFO     │ WebSocket disconnected. Total: 7
+INFO:     127.0.0.1:50700 - "GET /api/ops/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50701 - "GET /api/ops/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50704 - "GET /api/a2a/log HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50706 - "GET /api/ops/findings?limit=50 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50708 - "GET /api/sales/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50709 - "GET /api/sales/metrics HTTP/1.1" 200 OK
+INFO:     ('127.0.0.1', 50711) - "WebSocket /ws/ops" [accepted]
+21:07:16 │ 🌐 API                │ INFO     │ WebSocket connected. Total: 8
+INFO:     connection closed
+21:07:16 │ 🌐 API                │ INFO     │ WebSocket disconnected. Total: 7
+INFO:     127.0.0.1:50700 - "GET /api/sales/findings?limit=50 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50701 - "GET /api/support/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50704 - "GET /api/support/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50706 - "GET /api/support/findings?limit=50 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50701 - "GET /api/ops/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50704 - "GET /api/ops/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50706 - "GET /api/a2a/log HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50708 - "GET /api/finance/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50709 - "GET /api/finance/metrics HTTP/1.1" 200 OK
+INFO:     ('127.0.0.1', 50714) - "WebSocket /ws/ops" [accepted]
+21:07:16 │ 🌐 API                │ INFO     │ WebSocket connected. Total: 8
+INFO:     127.0.0.1:50701 - "GET /api/ops/findings?limit=50 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50704 - "GET /api/sales/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50706 - "GET /api/sales/metrics HTTP/1.1" 200 OK
+INFO:     connection open
+INFO:     127.0.0.1:50708 - "GET /api/sales/findings?limit=50 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50709 - "GET /api/support/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50701 - "GET /api/support/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50704 - "GET /api/support/findings?limit=50 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50700 - "GET /api/finance/findings?limit=50 HTTP/1.1" 200 OK
+INFO:     ('127.0.0.1', 50718) - "WebSocket /ws/sales" [accepted]
+21:07:16 │ 🌐 API                │ INFO     │ WebSocket connected. Total: 9
+INFO:     127.0.0.1:50706 - "GET /api/finance/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50708 - "GET /api/finance/metrics HTTP/1.1" 200 OK
+INFO:     connection open
+INFO:     127.0.0.1:50704 - "GET /api/finance/findings?limit=50 HTTP/1.1" 200 OK
+INFO:     ('127.0.0.1', 50719) - "WebSocket /ws/support" [accepted]
+21:07:16 │ 🌐 API                │ INFO     │ WebSocket connected. Total: 10
+INFO:     connection open
+INFO:     ('127.0.0.1', 50720) - "WebSocket /ws/finance" [accepted]
+21:07:16 │ 🌐 API                │ INFO     │ WebSocket connected. Total: 11
+INFO:     connection open
+INFO:     127.0.0.1:50704 - "GET /api/ops/escalations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50704 - "GET /api/ops/escalations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50704 - "GET /api/sales/escalations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50708 - "GET /api/sales/escalations HTTP/1.1" 200 OK
+21:07:17 │ 🌐 API                │ INFO     │ WebSocket disconnected. Total: 10
+21:07:17 │ 🌐 API                │ INFO     │ WebSocket disconnected. Total: 9
+INFO:     127.0.0.1:50708 - "GET /api/finance/escalations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50708 - "GET /api/finance/escalations HTTP/1.1" 200 OK
+21:07:17 │ 🌐 API                │ INFO     │ WebSocket disconnected. Total: 8
+INFO:     connection closed
+INFO:     connection closed
+INFO:     connection closed
+INFO:     connection closed
+INFO:     127.0.0.1:50737 - "GET /api/ops/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50739 - "GET /api/ops/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50741 - "GET /api/a2a/log HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50743 - "GET /api/ops/findings?limit=50 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50745 - "GET /api/sales/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50746 - "GET /api/sales/metrics HTTP/1.1" 200 OK
+INFO:     ('127.0.0.1', 50748) - "WebSocket /ws/ops" [accepted]
+21:08:01 │ 🌐 API                │ INFO     │ WebSocket connected. Total: 9
+INFO:     connection closed
+21:08:01 │ 🌐 API                │ INFO     │ WebSocket disconnected. Total: 8
+INFO:     127.0.0.1:50737 - "GET /api/sales/findings?limit=50 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50739 - "GET /api/support/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50741 - "GET /api/support/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50743 - "GET /api/support/findings?limit=50 HTTP/1.1" 200 OK
+INFO:     ('127.0.0.1', 50751) - "WebSocket /ws/ops" [accepted]
+21:08:01 │ 🌐 API                │ INFO     │ WebSocket connected. Total: 9
+INFO:     127.0.0.1:50739 - "GET /api/ops/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50741 - "GET /api/ops/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50743 - "GET /api/a2a/log HTTP/1.1" 200 OK
+INFO:     connection open
+INFO:     127.0.0.1:50745 - "GET /api/finance/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50746 - "GET /api/finance/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50739 - "GET /api/ops/findings?limit=50 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50741 - "GET /api/sales/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50743 - "GET /api/sales/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50745 - "GET /api/sales/findings?limit=50 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50746 - "GET /api/support/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50739 - "GET /api/support/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50741 - "GET /api/support/findings?limit=50 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50737 - "GET /api/finance/findings?limit=50 HTTP/1.1" 200 OK
+INFO:     ('127.0.0.1', 50755) - "WebSocket /ws/sales" [accepted]
+21:08:01 │ 🌐 API                │ INFO     │ WebSocket connected. Total: 10
+INFO:     connection open
+INFO:     127.0.0.1:50741 - "GET /api/ops/escalations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50743 - "GET /api/finance/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50745 - "GET /api/finance/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50737 - "GET /api/finance/findings?limit=50 HTTP/1.1" 200 OK
+INFO:     ('127.0.0.1', 50756) - "WebSocket /ws/support" [accepted]
+21:08:01 │ 🌐 API                │ INFO     │ WebSocket connected. Total: 11
+INFO:     connection open
+INFO:     ('127.0.0.1', 50757) - "WebSocket /ws/finance" [accepted]
+21:08:01 │ 🌐 API                │ INFO     │ WebSocket connected. Total: 12
+INFO:     connection open
+INFO:     127.0.0.1:50737 - "GET /api/sales/escalations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50737 - "GET /api/ops/escalations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50745 - "GET /api/sales/escalations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50737 - "GET /api/finance/escalations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50737 - "GET /api/finance/escalations HTTP/1.1" 200 OK
+21:08:02 │ 🌐 API                │ INFO     │ WebSocket disconnected. Total: 11
+21:08:02 │ 🌐 API                │ INFO     │ WebSocket disconnected. Total: 10
+21:08:02 │ 🌐 API                │ INFO     │ WebSocket disconnected. Total: 9
+21:08:02 │ 🌐 API                │ INFO     │ WebSocket disconnected. Total: 8
+INFO:     connection closed
+INFO:     connection closed
+INFO:     connection closed
+INFO:     connection closed
+INFO:     127.0.0.1:50766 - "GET /api/ops/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50768 - "GET /api/ops/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50770 - "GET /api/a2a/log HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50774 - "GET /api/ops/findings?limit=50 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50776 - "GET /api/sales/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50778 - "GET /api/sales/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50766 - "GET /api/sales/findings?limit=50 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50768 - "GET /api/support/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50770 - "GET /api/support/metrics HTTP/1.1" 200 OK
+INFO:     ('127.0.0.1', 50772) - "WebSocket /ws/ops" [accepted]
+21:08:10 │ 🌐 API                │ INFO     │ WebSocket connected. Total: 9
+INFO:     connection closed
+21:08:10 │ 🌐 API                │ INFO     │ WebSocket disconnected. Total: 8
+INFO:     127.0.0.1:50774 - "GET /api/support/findings?limit=50 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50768 - "GET /api/ops/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50770 - "GET /api/ops/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50774 - "GET /api/a2a/log HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50768 - "GET /api/ops/findings?limit=50 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50770 - "GET /api/sales/status HTTP/1.1" 200 OK
+INFO:     ('127.0.0.1', 50781) - "WebSocket /ws/ops" [accepted]
+21:08:11 │ 🌐 API                │ INFO     │ WebSocket connected. Total: 9
+INFO:     127.0.0.1:50774 - "GET /api/sales/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50768 - "GET /api/sales/findings?limit=50 HTTP/1.1" 200 OK
+INFO:     connection open
+INFO:     127.0.0.1:50770 - "GET /api/support/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50776 - "GET /api/finance/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50766 - "GET /api/finance/findings?limit=50 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50774 - "GET /api/support/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50768 - "GET /api/support/findings?limit=50 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50778 - "GET /api/finance/metrics HTTP/1.1" 200 OK
+INFO:     ('127.0.0.1', 50785) - "WebSocket /ws/sales" [accepted]
+21:08:11 │ 🌐 API                │ INFO     │ WebSocket connected. Total: 10
+INFO:     127.0.0.1:50770 - "GET /api/finance/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50766 - "GET /api/finance/findings?limit=50 HTTP/1.1" 200 OK
+INFO:     connection open
+INFO:     127.0.0.1:50768 - "GET /api/finance/metrics HTTP/1.1" 200 OK
+INFO:     ('127.0.0.1', 50786) - "WebSocket /ws/finance" [accepted]
+21:08:11 │ 🌐 API                │ INFO     │ WebSocket connected. Total: 11
+INFO:     connection open
+INFO:     127.0.0.1:50768 - "GET /api/ops/escalations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50766 - "GET /api/ops/escalations HTTP/1.1" 200 OK
+INFO:     ('127.0.0.1', 50787) - "WebSocket /ws/support" [accepted]
+21:08:11 │ 🌐 API                │ INFO     │ WebSocket connected. Total: 12
+INFO:     connection open
+21:08:11 │ 🌐 API                │ INFO     │ WebSocket disconnected. Total: 11
+INFO:     127.0.0.1:50766 - "GET /api/sales/escalations HTTP/1.1" 200 OK
+21:08:11 │ 🌐 API                │ INFO     │ WebSocket disconnected. Total: 10
+21:08:12 │ 🌐 API                │ INFO     │ WebSocket disconnected. Total: 9
+21:08:12 │ 🌐 API                │ INFO     │ WebSocket disconnected. Total: 8
+INFO:     127.0.0.1:50766 - "GET /api/sales/escalations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50766 - "GET /api/finance/escalations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50766 - "GET /api/finance/escalations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50805 - "GET /api/ops/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50807 - "GET /api/ops/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50809 - "GET /api/a2a/log HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50811 - "GET /api/ops/findings?limit=50 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50812 - "GET /api/sales/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50814 - "GET /api/sales/metrics HTTP/1.1" 200 OK
+INFO:     ('127.0.0.1', 50816) - "WebSocket /ws/ops" [accepted]
+21:09:19 │ 🌐 API                │ INFO     │ WebSocket connected. Total: 9
+INFO:     ('127.0.0.1', 50818) - "WebSocket /ws/ops" [accepted]
+21:09:19 │ 🌐 API                │ INFO     │ WebSocket connected. Total: 10
+INFO:     connection closed
+INFO:     connection open
+21:09:19 │ 🌐 API                │ INFO     │ WebSocket disconnected. Total: 9
+INFO:     127.0.0.1:50805 - "GET /api/sales/findings?limit=50 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50807 - "GET /api/support/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50809 - "GET /api/support/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50811 - "GET /api/support/findings?limit=50 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50807 - "GET /api/ops/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50809 - "GET /api/ops/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50811 - "GET /api/a2a/log HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50812 - "GET /api/finance/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50807 - "GET /api/ops/findings?limit=50 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50809 - "GET /api/sales/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50811 - "GET /api/sales/metrics HTTP/1.1" 200 OK
+INFO:     ('127.0.0.1', 50822) - "WebSocket /ws/sales" [accepted]
+21:09:19 │ 🌐 API                │ INFO     │ WebSocket connected. Total: 10
+INFO:     127.0.0.1:50812 - "GET /api/sales/findings?limit=50 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50807 - "GET /api/support/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50809 - "GET /api/support/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50811 - "GET /api/support/findings?limit=50 HTTP/1.1" 200 OK
+INFO:     connection open
+INFO:     127.0.0.1:50814 - "GET /api/finance/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50805 - "GET /api/finance/findings?limit=50 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50812 - "GET /api/finance/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50814 - "GET /api/finance/metrics HTTP/1.1" 200 OK
+INFO:     ('127.0.0.1', 50823) - "WebSocket /ws/support" [accepted]
+21:09:19 │ 🌐 API                │ INFO     │ WebSocket connected. Total: 11
+INFO:     connection open
+INFO:     127.0.0.1:50805 - "GET /api/finance/findings?limit=50 HTTP/1.1" 200 OK
+INFO:     ('127.0.0.1', 50824) - "WebSocket /ws/finance" [accepted]
+21:09:19 │ 🌐 API                │ INFO     │ WebSocket connected. Total: 12
+INFO:     connection open
+INFO:     127.0.0.1:50805 - "GET /api/ops/escalations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50805 - "GET /api/ops/escalations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50805 - "GET /api/sales/escalations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50805 - "GET /api/sales/escalations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50805 - "GET /api/finance/escalations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50805 - "GET /api/finance/escalations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50833 - "GET /api/ops/findings?limit=50 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50840 - "GET /api/ops/findings?limit=1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50841 - "GET /api/finance/findings?limit=1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50846 - "GET /api/ops/findings HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50847 - "GET /api/finance/findings HTTP/1.1" 200 OK
+INFO:     connection closed
+INFO:     connection closed
+INFO:     connection closed
+INFO:     connection closed
+INFO:     connection closed
+INFO:     connection closed
+INFO:     connection closed
+INFO:     connection closed
+INFO:     connection closed
+INFO:     connection closed
+INFO:     connection closed
+INFO:     connection closed
+21:14:19 │ 🌐 API                │ INFO     │ WebSocket disconnected. Total: 11
+21:14:19 │ 🌐 API                │ INFO     │ WebSocket disconnected. Total: 10
+21:14:19 │ 🌐 API                │ INFO     │ WebSocket disconnected. Total: 9
+21:14:19 │ 🌐 API                │ INFO     │ WebSocket disconnected. Total: 8
+21:14:19 │ 🌐 API                │ INFO     │ WebSocket disconnected. Total: 7
+21:14:19 │ 🌐 API                │ INFO     │ WebSocket disconnected. Total: 6
+21:14:19 │ 🌐 API                │ INFO     │ WebSocket disconnected. Total: 5
+21:14:19 │ 🌐 API                │ INFO     │ WebSocket disconnected. Total: 4
+21:14:20 │ 🌐 API                │ INFO     │ WebSocket disconnected. Total: 3
+21:14:20 │ 🌐 API                │ INFO     │ WebSocket disconnected. Total: 2
+21:14:20 │ 🌐 API                │ INFO     │ WebSocket disconnected. Total: 1
+21:14:20 │ 🌐 API                │ INFO     │ WebSocket disconnected. Total: 0
